@@ -31,6 +31,7 @@ Ruby on Rails エンジニア / VTuber 蜘蛛糸まなの配信・SNS・コミ�
     ├── mana002.png     # 立ち絵
     ├── og.png          # OGP 画像
     ├── join-discord.png # Discord CTA 画像
+    ├── gbf-connect.svg, yomizome.svg # グラコネ・よみぞめのロゴ
     └── *.svg           # SNS アイコン
 ```
 
